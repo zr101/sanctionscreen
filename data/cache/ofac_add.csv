@@ -56,7 +56,7 @@
 767,465,"Devonshire House, 1 Devonshire Street","London","United Kingdom",-0- 
 768,466,"Kawabe Building, 1-5 Kanda Nishiki-Cho, Chiyoda-Ku","Tokyo","Japan",-0- 
 815,500,"5250 Ferrier Street","Montreal, Quebec","Canada",-0- 
-906,44386,"4th Floor, 189 Marsh Wall","London E14 9SH","United Kingdom",-0- 
+906,44386,"SQB Building, 4th Floor, 77 Marsh Wall","London E14 9SH","United Kingdom",-0- 
 906,44387,"Edificio Atlantic, Oficina 4 H, Calle D No. 8 entre 1ra. y 3ra., Vedado, Plaza de la Revolucion","Havana 10400","Cuba",-0- 
 907,572,"54 Rue Richelieu","Paris","France",-0- 
 1042,660,-0- ,-0- ,"Spain",-0- 
@@ -5640,26 +5640,6 @@
 18931,28782,"Room B, 5/F, Building 2, Guilong Jiayuan Gui Yuan North Road, Guiyuan Neighborhood St Office, Luohu District","Shenzhen, Guangdong","China",-0- 
 18931,28783,"15th Floor, Ming Shang Ge Building, Bao'an Street, Luo Hu Area","Shenzhen, Guangdong","China",-0- 
 18931,28784,"Flat/Room 1610, Nan Fung Tower, 173 Des Voeux Road Central",-0- ,"Hong Kong",-0- 
-18939,28808,-0- ,-0- ,"Panama",-0- 
-18940,28809,-0- ,-0- ,-0- ,-0- 
-18941,28810,-0- ,-0- ,-0- ,-0- 
-18942,28811,-0- ,-0- ,-0- ,-0- 
-18943,28812,-0- ,-0- ,-0- ,-0- 
-18944,28813,-0- ,-0- ,-0- ,-0- 
-18950,28825,"Enrique A. Jimenez y Calle 16, Zona Libre de Colon","Colon","Panama",-0- 
-18951,28827,"Calle 15 entre Avenida Santa Isabel y Avenida Roosevelt, Zona Libre de Colon","Colon","Panama",-0- 
-18951,28828,"Torre Generali, Piso 11 y 12, Calle 54 Este y Avenida Samuel Lewis","Panama","Panama",-0- 
-18951,29531,-0- ,-0- ,"Colombia",-0- 
-18951,29533,-0- ,-0- ,"Guatemala",-0- 
-18951,29534,-0- ,-0- ,"Belize",-0- 
-18951,29535,-0- ,-0- ,"Costa Rica",-0- 
-18951,29536,-0- ,-0- ,"El Salvador",-0- 
-18951,29538,-0- ,-0- ,"Mexico",-0- 
-18951,29539,-0- ,-0- ,"Bolivia",-0- 
-18951,29540,-0- ,-0- ,"Honduras",-0- 
-18951,29541,-0- ,-0- ,"Nicaragua",-0- 
-18951,29542,-0- ,-0- ,"Uruguay",-0- 
-18952,28830,"Pueblo Nuevo Calle 22 Edificio La Galera Local 8","Panama","Panama",-0- 
 18953,28832,"Tonghung-dong, Chung-guyok","Pyongyang","Korea, North",-0- 
 18953,28833,"Tonghung-dong, Central District","Pyongyang","Korea, North",-0- 
 18954,28835,"Tonghung-dong, Chung-guyok","Pyongyang","Korea, North",-0- 
@@ -5732,7 +5712,6 @@
 19100,29529,-0- ,-0- ,"Region: Kafia Kingi",-0- 
 19128,29110,-0- ,"Bangui","Central African Republic",-0- 
 19129,29112,-0- ,"Bangui","Central African Republic",-0- 
-19130,29113,-0- ,-0- ,-0- ,-0- 
 19133,29252,-0- ,"Cuernavaca, Morelos","Mexico",-0- 
 19134,29955,-0- ,-0- ,"Mexico",-0- 
 19135,29253,-0- ,"Cuernavaca, Morelos","Mexico",-0- 
@@ -5742,45 +5721,6 @@
 19140,29953,-0- ,-0- ,"Mexico",-0- 
 19141,29254,-0- ,-0- ,"Mexico",-0- 
 19142,29954,-0- ,-0- ,"Mexico",-0- 
-19144,29131,"Calle 15 Y Avenida Roosevelt","Colon Free Zone","Panama",-0- 
-19144,29132,"PO Box 3294","Panama City","Panama",-0- 
-19146,29137,-0- ,-0- ,"Panama",-0- 
-19147,29139,-0- ,-0- ,"Panama",-0- 
-19149,29143,-0- ,-0- ,"Panama",-0- 
-19150,29145,-0- ,-0- ,"Panama",-0- 
-19151,29147,-0- ,-0- ,"Panama",-0- 
-19155,29155,-0- ,-0- ,"Panama",-0- 
-19156,29157,-0- ,-0- ,"Panama",-0- 
-19157,29159,-0- ,-0- ,"Panama",-0- 
-19158,29161,-0- ,-0- ,"Panama",-0- 
-19159,29163,-0- ,-0- ,"Panama",-0- 
-19161,29167,-0- ,-0- ,"Panama",-0- 
-19162,29169,-0- ,-0- ,"Panama",-0- 
-19165,29175,-0- ,-0- ,"Panama",-0- 
-19167,29179,-0- ,-0- ,"Panama",-0- 
-19168,29181,-0- ,-0- ,"Panama",-0- 
-19170,29185,-0- ,-0- ,"Panama",-0- 
-19172,29189,-0- ,-0- ,"Panama",-0- 
-19174,29193,-0- ,-0- ,"Panama",-0- 
-19175,29195,-0- ,-0- ,"Panama",-0- 
-19176,29197,-0- ,-0- ,"Panama",-0- 
-19178,29201,-0- ,-0- ,"Panama",-0- 
-19179,29204,"Calle 16 y Ave. Roosevelt Edif. Vida Panama, Zona Libre","Colon","Panama",-0- 
-19179,29205,"P.O. Box No. 1578, Zona Libre","Colon","Panama",-0- 
-19180,29207,-0- ,-0- ,"Panama",-0- 
-19182,29211,-0- ,-0- ,"Panama",-0- 
-19183,29213,-0- ,-0- ,"Panama",-0- 
-19184,29215,-0- ,-0- ,"Panama",-0- 
-19186,29219,-0- ,-0- ,"Panama",-0- 
-19187,29221,-0- ,-0- ,"Panama",-0- 
-19188,29223,-0- ,-0- ,"Panama",-0- 
-19190,29227,-0- ,-0- ,"Panama",-0- 
-19193,29233,-0- ,-0- ,"Panama",-0- 
-19194,29235,-0- ,-0- ,"Panama",-0- 
-19195,29236,-0- ,-0- ,-0- ,-0- 
-19198,29242,-0- ,-0- ,"Panama",-0- 
-19199,29244,-0- ,-0- ,"Panama",-0- 
-19202,29250,-0- ,-0- ,"Panama",-0- 
 19228,29317,-0- ,-0- ,"Iran",-0- 
 19229,29318,-0- ,-0- ,"Iran",-0- 
 19230,29319,-0- ,-0- ,"Iran",-0- 
@@ -5805,7 +5745,6 @@
 19276,29361,"Floor 17, Verdun 732 Building, Rachid Karameh Street, Verdun","Beirut","Lebanon",-0- 
 19276,29362,"Verdun 732 Center, Rachid Karame Street","Beirut","Lebanon",-0- 
 19276,29363,"P.O. Box 113-5333","Beirut","Lebanon",-0- 
-19308,29383,-0- ,-0- ,"Panama",-0- 
 19328,29409,-0- ,-0- ,-0- ,-0- 
 19388,29469,-0- ,-0- ,-0- ,-0- 
 19389,29490,-0- ,-0- ,-0- ,-0- 
@@ -14116,7 +14055,6 @@
 40203,59883,"Ul. Polkovaya, d. 3, Str. 6, r. 13","Moscow 127018","Russia",-0- 
 40203,59884,"36613 Polkovaya","Moscow","Russia",-0- 
 40204,59886,"Ul. Letnikovskaya D. 20, Str. 4, Pom. I. Kom. 3","Moscow 115114","Russia",-0- 
-40205,59888,-0- ,"Paris","France",-0- 
 40206,59893,"Nab. Presnenskaya D. 6, Str. 2, Floor 6, Pomeshch.1","Moscow 123112","Russia",-0- 
 40207,59891,"Room 2105, QD5399, Trend Centre, 29-31 Cheung Lee Street, Chai Wan","Hong Kong","China",-0- 
 40208,59896,"d. 43 str. 1, ul. Vorontsovskaya","Moscow 109147","Russia",-0- 
@@ -20603,7 +20541,6 @@
 51266,78315,-0- ,-0- ,"Venezuela",-0- 
 51267,78014,"Room 1, Building 4, Lane 3-y Mitinskiy","Moscow 125368","Russia",-0- 
 51268,78130,-0- ,"Caracas","Venezuela",-0- 
-51269,78131,-0- ,-0- ,"Venezuela",-0- 
 51270,78109,-0- ,"Caracas","Venezuela",-0- 
 51271,78112,-0- ,-0- ,"Venezuela",-0- 
 51272,78132,-0- ,-0- ,"Venezuela",-0- 
@@ -22743,24 +22680,9 @@
 55064,84197,-0- ,"Khabarovsk","Russia",-0- 
 55065,84199,-0- ,-0- ,"Russia",-0- 
 55082,84212,-0- ,"Dubai","United Arab Emirates",-0- 
-55083,84214,"Unit 2502, Preatoni Tower, Cluster L2, Jumeirah Lakes Towers","Dubai","United Arab Emirates",-0- 
-55084,84215,-0- ,-0- ,-0- ,-0- 
-55085,84217,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55086,84218,-0- ,-0- ,-0- ,-0- 
-55089,84223,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55090,84224,-0- ,-0- ,-0- ,-0- 
-55091,84226,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55092,84227,-0- ,-0- ,-0- ,-0- 
-55093,84229,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55094,84230,-0- ,-0- ,-0- ,-0- 
-55095,84232,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
-55096,84233,-0- ,-0- ,-0- ,-0- 
-55097,84234,-0- ,-0- ,-0- ,-0- 
-55098,84235,-0- ,-0- ,-0- ,-0- 
 55099,84237,"S18W1119, Shed No. 18, Al Hulaila Industrial Zone-FZ","Ras al Khaimah","United Arab Emirates",-0- 
 55099,84611,"Office 911, Cluster C, Jumeira Lake Towers, Gold Crest Executive Towers","Dubai","United Arab Emirates",-0- 
 55099,84636,"P.O. Box 643735","Dubai","United Arab Emirates",-0- 
-55100,84238,-0- ,-0- ,-0- ,-0- 
 55183,84422,-0- ,"Vladivostok","Russia",-0- 
 55189,84405,"Airport St","Sana'a","Yemen",-0- 
 55190,84408,-0- ,"Al Hudaydah","Yemen",-0- 
@@ -23365,12 +23287,25 @@
 56428,86416,"Room D5, 5/F, King Yip Factory Building, 59 King Yip Street, Kwun Tong","Hong Kong","China",-0- 
 56429,86418,-0- ,-0- ,"Italy",-0- 
 56430,86420,-0- ,-0- ,"Greece",-0- 
+56444,86677,-0- ,-0- ,"Bahamas, The",-0- 
 56462,86439,-0- ,"La Cruz de Huanacaxtle, Nayarit","Mexico",-0- 
 56463,86452,-0- ,"Limon","Costa Rica",-0- 
 56482,86456,-0- ,"Amman","Jordan",-0- 
 56483,86458,-0- ,-0- ,"Egypt",-0- 
 56484,86472,-0- ,"Caracas","Venezuela",-0- 
 56485,86474,-0- ,"Caracas","Venezuela",-0- 
+56522,86492,-0- ,-0- ,"Bahamas, The",-0- 
+56523,86494,-0- ,-0- ,"Bahamas, The",-0- 
+56524,86496,-0- ,-0- ,"Bahamas, The",-0- 
+56525,86498,-0- ,-0- ,"Bahamas, The",-0- 
+56526,86500,-0- ,-0- ,"Bahamas, The",-0- 
+56528,86504,-0- ,"Nassau","Bahamas, The",-0- 
+56529,86506,-0- ,"Nassau","Bahamas, The",-0- 
+56530,86508,-0- ,"Nassau","Bahamas, The",-0- 
+56531,86510,-0- ,"Nassau","Bahamas, The",-0- 
+56532,86512,-0- ,"Nassau","Bahamas, The",-0- 
+56533,86514,-0- ,"Nassau","Bahamas, The",-0- 
+56534,86516,-0- ,"Nassau","Bahamas, The",-0- 
 56536,86519,"Avenida Carrera 19 No. 97-31 Of. 603","Bogota","Colombia",-0- 
 56537,86521,-0- ,"Bogota","Colombia",-0- 
 56537,86522,-0- ,-0- ,"United Arab Emirates",-0- 
@@ -23449,6 +23384,10 @@
 56649,86671,-0- ,-0- ,"Venezuela",-0- 
 56650,86673,-0- ,-0- ,"Venezuela",-0- 
 56651,86675,-0- ,-0- ,"Venezuela",-0- 
+56652,86679,-0- ,"Nassau","Bahamas, The",-0- 
+56653,86681,-0- ,"Nassau","Bahamas, The",-0- 
+56653,86682,-0- ,-0- ,"Colombia",-0- 
+56654,86684,-0- ,"Freeport","Bahamas, The",-0- 
 56655,86686,-0- ,-0- ,-0- ,-0- 
 56662,86692,-0- ,-0- ,"Panama",-0- 
 56663,86694,-0- ,-0- ,"Panama",-0- 
@@ -23508,10 +23447,16 @@
 56724,86810,-0- ,-0- ,-0- ,-0- 
 56730,86826,-0- ,-0- ,"Lebanon",-0- 
 56731,86828,-0- ,-0- ,"Lebanon",-0- 
+56732,86830,-0- ,-0- ,"Bahamas, The",-0- 
 56733,86832,-0- ,"Limon","Costa Rica",-0- 
+56734,86834,-0- ,-0- ,"Bahamas, The",-0- 
 56735,86836,-0- ,"Limon","Costa Rica",-0- 
+56736,86838,-0- ,-0- ,"Jamaica",-0- 
 56737,86842,-0- ,"Limon","Costa Rica",-0- 
+56738,86841,-0- ,-0- ,"Bahamas, The",-0- 
+56739,86844,-0- ,-0- ,"Bahamas, The",-0- 
 56740,86846,-0- ,-0- ,"Costa Rica",-0- 
+56741,86848,-0- ,-0- ,"Bahamas, The",-0- 
 56742,86850,-0- ,"Limon","Costa Rica",-0- 
 56743,86852,-0- ,"Limon","Costa Rica",-0- 
 56744,86854,-0- ,"Limon","Costa Rica",-0- 
@@ -25255,16 +25200,22 @@
 59317,91409,"48, Aigialeias Street, 4th Floor","Maroussi 15125","Greece",-0- 
 59317,91410,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
 59318,91393,-0- ,-0- ,"United Kingdom",-0- 
+59321,91401,"1640E0, F, Krang Angkrang, Krang Tnong","Por Sen Chey, Phnom Penh","Cambodia",-0- 
 59322,91402,-0- ,-0- ,"Moldova",-0- 
+59323,91406,"House 1640EO, Street F, Sangkat Krang Thnong","Khan Sensok, Phnom Penh 120804","Cambodia",-0- 
 59325,91412,"Ciocana Chisinau, str. Targoviste 5A","Chisinau MD-2044","Moldova",-0- 
 59326,91427,-0- ,-0- ,"Russia",-0- 
 59326,91475,-0- ,"Dubai","United Arab Emirates",-0- 
+59327,91413,"House D100, Street Maha D, Sangkat Kraing Thnong","Khan Sensok, Phnom Penh 120804","Cambodia",-0- 
 59328,91415,"10 Anson Road, International Plaza, #20-05","Singapore 079903","Singapore",-0- 
 59329,91417,-0- ,-0- ,"Greece",-0- 
 59330,91421,"Gh. Asachi, 44, ap. (of.) 2","Chisinau MD-2028","Moldova",-0- 
+59331,91420,"Panda Tower TK, Floor 2-2A, Phum 10, Boeng Kak Muoy","Tuol Kouk, Phnom Penh 12151","Cambodia",-0- 
 59332,91424,-0- ,-0- ,"Moldova",-0- 
 59334,91428,"Trust Company Complex, Ajeltake Road","Ajeltake Island, Majuro 96960","Marshall Islands",-0- 
 59335,91431,-0- ,-0- ,"Greece",-0- 
+59336,91432,"Phnom Penh Thmei","Sen Sok, Phnom Penh","Cambodia",-0- 
+59336,91637,"Phum Bavet Kandal","Krong Bavet, Svay Rieng Province","Cambodia",-0- 
 59338,91438,-0- ,-0- ,"Greece",-0- 
 59339,91437,-0- ,-0- ,"Greece",-0- 
 59340,91440,"Unit No. 2205 Jumeirah Business Center 1, Parcel JLT-PH1-G2A","Dubai, Dubai","United Arab Emirates",-0- 
@@ -25278,6 +25229,8 @@
 59348,91456,"5 South Charlotte Street","Edinburgh, Scotland EH2 4AN","United Kingdom",-0- 
 59350,91460,"Suite 110, 12 South Bridge","Edinburgh, Scotland EH1 1DD","United Kingdom",-0- 
 59351,91463,"5 South Charlotte Street","Edinburgh, Scotland EH2 4AN","United Kingdom",-0- 
+59352,91462,-0- ,-0- ,-0- ,-0- 
+59353,91465,-0- ,"Nassau","Bahamas, The",-0- 
 59354,91469,"Mayden Road, (Grandstand), Nad Al Shiba, Bur Dubai","Dubai","United Arab Emirates",-0- 
 59355,91468,"Workshop 60, 3/F, Block A, East Sun Industrial Centre, No. 16, Shing Yip Street, Kwun Tong, Kowloon","Hong Kong","China",-0- 
 59356,91471,"sos. Balcani, 2/2, ap. (of.) 43, Buiucani Chisinau","Chisinau MD-2071","Moldova",-0- 
@@ -25285,4 +25238,48 @@
 59359,91478,"Lakan Road","Rasht, Gilan","Iran",-0- 
 59360,91480,-0- ,"As Sa'id District, Shabwa Governorate","Yemen",-0- 
 59361,91482,-0- ,"Ma'rib, Ma'rib Governorate","Yemen",-0- 
+59362,91484,"Tuol Sangkae","Ruessei Kaev, Phnom Penh","Cambodia",-0- 
+59363,91486,"Khnar, Chreav","Siem Reap, Siem Reap 17256","Cambodia",-0- 
+59364,91488,-0- ,-0- ,"Cuba",-0- 
+59364,91489,-0- ,-0- ,"United Kingdom",-0- 
+59365,91491,-0- ,"London","United Kingdom",-0- 
+59366,91493,-0- ,-0- ,"United Kingdom",-0- 
+59366,91494,"Dragones","Havana","Cuba",-0- 
+59367,91496,-0- ,"London","United Kingdom",-0- 
+59368,91498,-0- ,"Granma","Cuba",-0- 
+59369,91500,-0- ,"Panama City","Panama",-0- 
+59370,91502,-0- ,"Bayamo, Granma","Cuba",-0- 
+59371,91504,-0- ,"Havana","Cuba",-0- 
+59372,91506,-0- ,"Havana","Cuba",-0- 
+59373,91508,-0- ,"Havana","Cuba",-0- 
+59374,91510,-0- ,"Havana","Cuba",-0- 
+59375,91512,-0- ,"Santa Clara","Cuba",-0- 
+59376,91514,-0- ,"Havana","Cuba",-0- 
+59377,91516,-0- ,"Havana","Cuba",-0- 
+59377,91517,-0- ,"Holguin","Cuba",-0- 
+59377,91518,-0- ,"Camaguey","Cuba",-0- 
+59390,91540,"Room A-522, 188, Yesheng Lu, Pilot Free Trade Zone, Pudong Xinqu","Shanghai 201306","China",-0- 
+59391,91542,"18/B, Victoria Street, Victoria Extension Road","Thoothukudi, Tamil Nadu 628002","India",-0- 
+59392,91544,-0- ,-0- ,"India",-0- 
+59396,91551,"Dongnaxok-Nua Village, Sikohottabong","Vientiane","Laos",-0- 
+59397,91553,-0- ,-0- ,"Russia",-0- 
+59397,91554,-0- ,-0- ,"Ukraine",-0- 
+59403,91565,"1011, Universal Majestic, Ghatkopar Mankhurd Link Road, Chembur West","Mumbai, Maharashtra 400088","India",-0- 
+59404,91568,-0- ,"Mumbai","India",-0- 
+59405,91570,-0- ,"Mumbai","India",-0- 
+59407,91574,"No. 19, Ground Floor, Shahriyar Street, Mahmoudieh, Tajrish City, Central District","Tehran, Tehran 1986656654","Iran",-0- 
+59408,91576,"Yesilkoy Mah. Ataturk Cad. No: 10 A2, Blok D:182 - Istanbul Dunya Ticaret Merkezi","Istanbul 34149","Turkey",-0- 
+59408,91577,"Ataturk, 1. Ikitelli Cad. 1/A D:20","Basaksehir, Istanbul 34490","Turkey",-0- 
+59409,91579,"Floor 2, No. 54, Falamak crossroad, Dademan Blvd, Shahrak-e-Gharb","Tehran","Iran",-0- 
+59409,91580,"No. 1, Emam Ali, Blvd., Mohammad Shahr","Karaj","Iran",-0- 
+59410,91583,"D:0, No:17 Baspinar (Organize) Osb Mahallesi O.S.B. 5., Bolge 83541 Nolu Caddesi","Sehitkamil, Gaziantep 27500","Turkey",-0- 
+59411,91585,-0- ,"Sehitkamil, Gaziantep","Turkey",-0- 
+59422,91607,"Office 960, Tamani Arts Office, Business Bay","Dubai","United Arab Emirates",-0- 
+59423,91608,-0- ,-0- ,-0- ,-0- 
+59424,91610,"Ziya Gokalp Mah. Suleyman Demirel Bulv. Mall of Istanbul Ofis, Blok No: 7F/129","Basaksehir, Istanbul","Turkey",-0- 
+59425,91612,"No: 28 Doganlar 1419 Sokak","Bornova, Izmir 35050","Turkey",-0- 
+59426,91615,-0- ,"Bousher","Oman",-0- 
+59427,91617,"Plot No. 548-549, Gate 3, Street 4, Quaid-e-Azam Truck Stand, Hawksbay Road, Kemari Town, Karachi West","Karachi, Sindh","Pakistan",-0- 
+59427,91618,"Office No. 305, Plot No. 500/A, Gate No. 3, New Truck Stand, Hawksbay Road","Karachi, Sindh","Pakistan",-0- 
+59430,91639,-0- ,"Santa Cruz del Norte","Cuba",-0- 
 
